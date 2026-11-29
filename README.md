@@ -69,7 +69,7 @@
 
 <h2 align="center">⚡ Stats ⚡</h2> <be> <div align=center> <img width=390 align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmedmohamedgaber&show_icons=true&locale=en&layout=compact&theme=react" alt="ahmedmohamedgaber" /> &nbsp;<img width=390 align="center" src="https://github-readme-stats.vercel.app/api?username=ahmedmohamedgaber&show_icons=true&locale=en&theme=react&rank_icon=github&border_radius=10" alt="ahmedmohamedgaber" /> <img width=390 align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedmohamedgaber&theme=react" alt="ahmedmohamedgaber" /> </div> <br/>
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedmohamedgaber&theme=react-dark&hide_border=true&area=true" alt="Ahmed's GitHub activity graph" />
+  <img width="100%" src="https://activity-graph-wine.vercel.app/graph?username=ahmedmohamedgaber&theme=react-dark&hide_border=true&area=true" alt="Ahmed's GitHub activity graph" />
 </div> <br/>
 <div align="center">
   
