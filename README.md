@@ -50,6 +50,17 @@
 <hr/>
 
 
+<h2 align="center">💻 Full Stack, Live</h2>
+<p align="center">
+  <a href="https://gaberx.vercel.app/">
+    <img src="https://raw.githubusercontent.com/AhmedMohamedGaber/AhmedMohamedGaber/main/assets/code-window-typing.svg" alt="FullStackController.cs (C# .NET 8) and SkillsApp.tsx (React) typing out, from gaberx.vercel.app" width="760" />
+  </a>
+  <br/>
+  <a href="https://gaberx.vercel.app/">▶ Open the live version (run it, edit it)</a>
+</p>
+<hr/>
+
+
 <div align="center">
   <h2>🐍 My Contributions 🐍</h2>
   <br>
